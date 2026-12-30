@@ -954,6 +954,9 @@ function SearchTask(props) {
                     }} >
                     {charge.chargedTime}
                 </Typography>
+                <Typography variant="body2" color="text.secondary" sx={{ minWidth: 160 }}>
+                    充值校区：{charge.court?.trim() || UNKNOWN_COURT}
+                </Typography>
                 <Typography gutterBottom variant="body2"
                     sx={{
                         color: 'rgba(0, 0, 0, 0.6)',
